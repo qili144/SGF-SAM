@@ -1,5 +1,5 @@
 # SGF-SAM
-Official PyTorch implementation of "SGF-SAM: Semantic-Guided Detail Fusion for Adapting SAM in Remote Sensing Segmentation".
+Official PyTorch implementation of "SGF-SAM: Spatial-Aware Adaptation of SAM with Detail Fusion for Remote Sensing Imagery".
 
 This repository is currently under construction.
 
